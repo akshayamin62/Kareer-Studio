@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a2332;
+  --navy-950: #1a2332;
+  --navy-900: #243044;
+  --navy-800: #334155;
+  --navy-700: #475569;
+  --brand-blue: #2b6fd4;
+  --brand-blue-dark: #1e5bb8;
+  --brand-blue-light: #e8f1fc;
+  --brand-blue-muted: #5a94e0;
+  --cream: #faf9f7;
+  --surface: #f4f6f9;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-blue-dark: var(--brand-blue-dark);
+  --color-brand-blue-light: var(--brand-blue-light);
+  --color-brand-blue-muted: var(--brand-blue-muted);
+  --color-cream: var(--cream);
+  --color-surface: var(--surface);
+  --font-sans: var(--font-sans-app);
+  --font-display: var(--font-display-app);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--foreground);
+  font-family: var(--font-sans-app), system-ui, sans-serif;
+}
+
+.section-pad {
+  @apply px-4 py-20 sm:px-6 sm:py-24 lg:py-28;
+}
+
+.section-label {
+  @apply text-xs font-semibold uppercase tracking-[0.28em] text-brand-blue;
+}
+
+.font-display {
+  font-family: var(--font-display-app), Georgia, serif;
+}
+
+.text-gradient-accent {
+  background: linear-gradient(135deg, #2b6fd4 0%, #1e5bb8 55%, #243044 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.form-label {
+  @apply mb-1.5 block text-sm font-medium text-navy-800;
+}
+
+.form-input {
+  @apply w-full rounded-lg border border-navy-900/10 bg-white px-4 py-2.5 text-sm text-navy-900 transition-colors placeholder:text-navy-700/40 focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20;
+}
+
+.footer-simple-heading {
+  @apply text-sm font-bold uppercase tracking-wide text-navy-900;
+}
